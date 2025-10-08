@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> О студии | Kenshi </title>
+<style>
+body{
+background-image: url(fon5.png);
+background-size: 100%;
+background-attachment: scroll;
+}
+@font-face{
+font-family: kashimarusbycop;
+src: url(kashimarusbycop.otf);
+}
+h1 , h6{
+font-family:kashimarusbycop;
+letter-spacing: 0.1em;
+color: white;
+text-align: center;
+}
+
+p{
+font-family:kashimarusbycop;
+letter-spacing: 0.1em;
+color: white;
+text-align: center;
+width: 80%;
+
+padding-left: 150px;
+  padding-top: 40px;
+}
+
+.zoom-wrapper{
+height: 120px;
+overflow: hidden;
+border-radius: 10px;
+}
+
+.zoom-wrapper img{
+object-fit: cover;
+transition: transform 0.8s;
+height: 100%;
+}
+
+.zoom-wrapper:hover img{
+transform: scale(1.5);
+}
+
+table{
+color: black;
+margin: auto;
+border-radius: 20px;
+padding: 0.1px;
+border: 5px solid black;
+border-color: white;
+}
+
+th, td{
+padding: 10px;
+text-align: center;
+font-family:kashimarusbycop;
+letter-spacing: 0.1em;
+border-radius: 20px;
+
+}
+
+</style>
+
+</head>
+<body>
+<font size="5">
+<br><br><br><br><br><br><br>
+<h1>  О студии   </h1>
+<br>
+<p> 
+LO-FI GAMES — небольшая независимая игровая студия, базирующаяся в Бристоле, Великобритания, которая выпустила свою первую игру Kenshi в декабре 2018 года. Основанная Крисом Хантом в 2006 году, Lo-Fi Games изначально начинала как команда из одного человека. шесть долгих лет. В то время Крису приходилось работать охранником по ночам и одиноким разработчиком игр днем.
+</p>
+<br>
+<table  bgcolor="#8B0000" bordercolor="#ffffff">
+<tr>
+<td>
+<div class="zoom-wrapper">
+<center> <img src="L games.png" width="120" height="120" alt=""> </center>
+</div>
+</td>
+</tr>
+</table>
+<h6> Лого студии. </h6>
+
+<p>
+После успеха Kenshi в раннем доступе Steam Greenlight в 2013 году Крис, наконец, смог позволить себе собрать команду к лету 2014 года. Kenshi не только стала самой продаваемой игрой после выпуска, но и входила в сотню самых популярных игр в Steam. по состоянию на 2019 год может похвастаться «очень положительными» отзывами и средним временем игры в сотни часов.
+</p>
+<br>
+<table  bgcolor="#8B0000" bordercolor="#B8860B">
+<tr>
+<td>
+<div class="zoom-wrapper">
+<center> <img src="K games.png" width="120" height="120" alt=""> </center>
+</div>
+</td>
+</tr>
+</table>
+<h6> Основатель игры и студии Крис Хант. </h6>
+
+<br>
+<p>
+Команда студии Lo-fi Games<br>
+<br>
+Крис - Создатель  |
+Сэм - Программист  |
+Натали - Писатель  |
+<br>
+Оливер - Художник по окружающей среде  |
+Николо - Художник по окружающей среде  |
+Кристофер - Концепт художник  |
+<br>
+Будалы - Программист  |
+Джек - Координатор офиса  |
+Крейг - Ведущий программист  |
+<br>
+Сара - Операционный директор  |
+Мохамад - Ведущий художник  |
+Колтон - Писатель  |
+<br>
+Дэн - Руководитель отдела маркетинга  |
+Парень (да... именно парень) - Концептуальный дизайнер  |
+Ваджи - Технический художник  |
+<br>
+Мэг - Человек внутри @KenshiJP  |
+Дол - Композитор  |
+Кирсти - Младший комьюнити-менеджер  |
+<br>
+Кристофер - Немецкая локализация  |
+Джордж - Упрощенный китайский  |
+Крис - Контроль качества  |
+Диего - Мастер локализации 
+</p>
+<br>
+<h1> Текущее состояние на 19.11.23 </h1>
+<p>
+Kenshi теперь доступен на испанском, португальском, японском, немецком, русском, французском, упрощенном китайском и корейском языках! Мы по-прежнему поддерживаем Kenshi.
+<br>
+Kenshi 2 уже в пути, следите за обновлениями нашего сообщества и следите за нашими социальными сетями, чтобы следить за развитием событий.
+<br>
+МНОЖЕСТВО ОБНОВЛЕНИЙ ЛОКАЛИЗАЦИИ, ИСПРАВЛЕНИЕ ОШИБОК ВЕСА (CN) И ИСПРАВЛЕНИЕ ОШИБОК ШРИФТОВ (ГЛОБАЛЬНО).
+<br>
+В ЦЕНТРЕ ВНИМАНИЯ СООБЩЕСТВА № 13 + НОВЫЙ СВИТЕР КЕНШИ И КОНКУРС СКРИНШОТОВ НА ХЭЛЛОУИН
+</p>
+
+<h1> Ссылка на официальный сайт </h1>
+<p> <a href="https://lofigames.com"> тыкнуть сюда </a> </p>
+
+</body>
+</html>
